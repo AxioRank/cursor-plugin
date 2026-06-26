@@ -1,0 +1,25 @@
+{
+  "name": "axiorank",
+  "displayName": "AxioRank — Govern your coding agent",
+  "version": "0.1.0",
+  "description": "Block destructive commands, secret exfiltration, and prompt-injected tool results in Cursor, locally and offline, then mint a signed, offline-verifiable Coding Session Seal proving the session was governed.",
+  "author": {
+    "name": "AxioRank",
+    "email": "agents@axiorank.com"
+  },
+  "license": "MIT",
+  "homepage": "https://axiorank.com/coding-agent-security",
+  "keywords": [
+    "security",
+    "governance",
+    "agent-security",
+    "guardrails",
+    "hooks",
+    "mcp",
+    "secrets-detection",
+    "prompt-injection",
+    "provenance",
+    "axiorank"
+  ],
+  "logo": "assets/logo.svg"
+}

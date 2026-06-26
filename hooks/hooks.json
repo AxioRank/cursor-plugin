@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "beforeShellExecution": [
+      { "command": "./scripts/guard.sh" }
+    ],
+    "beforeMCPExecution": [
+      { "command": "./scripts/guard.sh" }
+    ],
+    "beforeReadFile": [
+      { "command": "./scripts/guard.sh" }
+    ],
+    "afterFileEdit": [
+      { "command": "./scripts/guard.sh" }
+    ],
+    "stop": [
+      { "command": "./scripts/guard.sh" }
+    ],
+    "sessionEnd": [
+      { "command": "./scripts/guard.sh" }
+    ]
+  }
+}
